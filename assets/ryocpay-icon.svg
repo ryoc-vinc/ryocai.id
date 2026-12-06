@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <!-- Deep obsidian luxury background -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050816" />
+      <stop offset="55%" stop-color="#0B122E" />
+      <stop offset="100%" stop-color="#080C22" />
+    </linearGradient>
+
+    <!-- Iridescent ambient aura -->
+    <radialGradient id="glowCyan" cx="72%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.45" />
+      <stop offset="55%" stop-color="#4285F4" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="28%" cy="76%" r="55%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.45" />
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Outer iridescent ring -->
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#4285F4" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0.95" />
+    </linearGradient>
+
+    <!-- Monogram R gradient -->
+    <linearGradient id="rGrad" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="45%" stop-color="#8AF4FF" />
+      <stop offset="100%" stop-color="#60A5FA" />
+    </linearGradient>
+
+    <!-- Accent leg & AI star gradient -->
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" />
+      <stop offset="55%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+
+    <linearGradient id="sparkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#FFE600" />
+      <stop offset="100%" stop-color="#00E5FF" />
+    </linearGradient>
+
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="14" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Rounded-square container -->
+  <rect x="0" y="0" width="1024" height="1024" rx="220" fill="url(#bgGrad)" />
+  <rect x="0" y="0" width="1024" height="1024" rx="220" fill="url(#glowCyan)" />
+  <rect x="0" y="0" width="1024" height="1024" rx="220" fill="url(#glowViolet)" />
+
+  <!-- Subtle inner circle safe-zone ring (fits 100% inside TikTok / WA circular avatar crop) -->
+  <circle cx="512" cy="512" r="418" fill="rgba(12, 19, 46, 0.55)" stroke="url(#ringGrad)" stroke-width="10" />
+  <circle cx="512" cy="512" r="386" fill="none" stroke="rgba(255, 255, 255, 0.08)" stroke-width="2.5" />
+
+  <!-- Geometric Bold 'R' Monogram centered within inner 60% safe zone -->
+  <g filter="url(#softGlow)">
+    <!-- Vertical stem + upper loop of 'R' -->
+    <path
+      d="M 342 308
+         H 544
+         C 634 308 692 360 692 436
+         C 692 508 640 558 556 566
+         L 442 566
+         L 442 716
+         H 342
+         Z
+         M 442 390
+         V 486
+         H 534
+         C 576 486 600 466 600 438
+         C 600 409 576 390 534 390
+         Z"
+      fill="url(#rGrad)"
+      fill-rule="evenodd"
+    />
+
+    <!-- Dynamic sweeping diagonal leg of 'R' (Pay / speed slash) -->
+    <path
+      d="M 498 548
+         L 598 548
+         L 708 716
+         H 592
+         Z"
+      fill="url(#accentGrad)"
+    />
+  </g>
+
+  <!-- Luminous 4-point Gemini AI star sparkle at top-right shoulder -->
+  <g transform="translate(716, 304)" filter="url(#softGlow)">
+    <path
+      d="M 0 -64 C 6 -18 18 -6 64 0 C 18 6 6 18 0 64 C -6 18 -18 6 -64 0 C -18 -6 -6 -18 0 -64 Z"
+      fill="url(#sparkGrad)"
+    />
+  </g>
+
+  <!-- Subtle secondary micro sparkle bottom-left -->
+  <g transform="translate(290, 690)">
+    <path
+      d="M 0 -24 C 2.5 -7 7 -2.5 24 0 C 7 2.5 2.5 7 0 24 C -2.5 7 -7 2.5 -24 0 C -7 -2.5 -2.5 -7 0 -24 Z"
+      fill="#7AF2FF"
+      opacity="0.85"
+    />
+  </g>
+</svg>
